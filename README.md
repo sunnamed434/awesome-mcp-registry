@@ -71,6 +71,7 @@ A self-curating directory of [Model Context Protocol](https://modelcontextprotoc
 | [zambodotdev/zambo-mcp](https://github.com/zambodotdev/zambo-mcp) | [67/100](SCORES.md#zambodotdevzambo-mcp) | 1 | Remote MCP endpoint providing cross-AI session handover, memory continuity, and verifiable execution receipts across a large tool set. |
 | [worklittle/jobs-mcp](https://github.com/worklittle/jobs-mcp) | [63/100](SCORES.md#worklittlejobs-mcp) | 0 | Public connector and skill files pointing to Worklittle's remote MCP server for searching over 4 million jobs with filters and saving jobs to a Worklittle account. |
 | [stonianua/neither-mcp](https://github.com/stonianua/neither-mcp) | [57/100](SCORES.md#stonianuaneither-mcp) | 0 | Neither is a decision-memory MCP server for Cursor, Claude Desktop, and Claude Code that connects to the Neither workspace API via a workspace key. |
+| [ReMynd](https://remyndai.com) | - | - | Local photographic memory for your Mac and your AI agents. |
 
 ## Communication (2)
 
