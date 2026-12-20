@@ -27,6 +27,7 @@
 {"d": "2026-11-29", "r": "0x4m4/hexstrike-ai", "s": 13997}
 {"d": "2026-12-06", "r": "0x4m4/hexstrike-ai", "s": 14198}
 {"d": "2026-12-14", "r": "0x4m4/hexstrike-ai", "s": 14452}
+{"d": "2026-12-20", "r": "0x4m4/hexstrike-ai", "s": 16115}
 {"d": "2026-06-14", "r": "1Panel-dev/MaxKB", "s": 21295}
 {"d": "2026-06-21", "r": "1Panel-dev/MaxKB", "s": 21371}
 {"d": "2026-06-28", "r": "1Panel-dev/MaxKB", "s": 21534}
@@ -37,6 +38,7 @@
 {"d": "2026-07-26", "r": "1Panel-dev/MaxKB", "s": 22236}
 {"d": "2026-08-02", "r": "1Panel-dev/MaxKB", "s": 22353}
 {"d": "2026-12-14", "r": "72-Hands/kilobat-cli", "s": 8}
+{"d": "2026-12-20", "r": "72-Hands/kilobat-cli", "s": 9}
 {"d": "2026-09-06", "r": "Agents365-ai/drawio-skill", "s": 9076}
 {"d": "2026-09-13", "r": "Agents365-ai/drawio-skill", "s": 9292}
 {"d": "2026-09-20", "r": "Agents365-ai/drawio-skill", "s": 9502}
@@ -60,6 +62,7 @@
 {"d": "2026-11-29", "r": "Autoposting-ai/autoposting-mcp", "s": 0}
 {"d": "2026-12-06", "r": "Autoposting-ai/autoposting-mcp", "s": 0}
 {"d": "2026-12-14", "r": "Autoposting-ai/autoposting-mcp", "s": 0}
+{"d": "2026-12-20", "r": "Autoposting-ai/autoposting-mcp", "s": 0}
 {"d": "2026-06-10", "r": "BeehiveInnovations/pal-mcp-server", "s": 11540}
 {"d": "2026-06-14", "r": "BeehiveInnovations/pal-mcp-server", "s": 11599}
 {"d": "2026-06-21", "r": "BeehiveInnovations/pal-mcp-server", "s": 11601}
@@ -89,6 +92,7 @@
 {"d": "2026-11-29", "r": "BeehiveInnovations/pal-mcp-server", "s": 11868}
 {"d": "2026-12-06", "r": "BeehiveInnovations/pal-mcp-server", "s": 11882}
 {"d": "2026-12-14", "r": "BeehiveInnovations/pal-mcp-server", "s": 11910}
+{"d": "2026-12-20", "r": "BeehiveInnovations/pal-mcp-server", "s": 11928}
 {"d": "2026-06-10", "r": "BrowserMCP/mcp", "s": 6550}
 {"d": "2026-06-14", "r": "BrowserMCP/mcp", "s": 6672}
 {"d": "2026-06-21", "r": "BrowserMCP/mcp", "s": 6706}
@@ -111,6 +115,7 @@
 {"d": "2026-11-29", "r": "BrowserMCP/mcp", "s": 7430}
 {"d": "2026-12-06", "r": "BrowserMCP/mcp", "s": 7454}
 {"d": "2026-12-14", "r": "BrowserMCP/mcp", "s": 7484}
+{"d": "2026-12-20", "r": "BrowserMCP/mcp", "s": 7521}
 {"d": "2026-06-14", "r": "BuyWhere/buywhere-mcp", "s": 4}
 {"d": "2026-06-21", "r": "BuyWhere/buywhere-mcp", "s": 4}
 {"d": "2026-06-28", "r": "BuyWhere/buywhere-mcp", "s": 3}
@@ -139,6 +144,12 @@
 {"d": "2026-11-29", "r": "BuyWhere/buywhere-mcp", "s": 14}
 {"d": "2026-12-06", "r": "BuyWhere/buywhere-mcp", "s": 14}
 {"d": "2026-12-14", "r": "BuyWhere/buywhere-mcp", "s": 14}
+{"d": "2026-12-20", "r": "BuyWhere/buywhere-mcp", "s": 14}
+{"d": "2026-12-20", "r": "CancelYourSaas/ai-detector", "s": 0}
+{"d": "2026-12-20", "r": "CancelYourSaas/hookcut-mcp", "s": 0}
+{"d": "2026-12-20", "r": "CancelYourSaas/publishr-mcp", "s": 0}
+{"d": "2026-12-20", "r": "CancelYourSaas/slidecut-mcp", "s": 0}
+{"d": "2026-12-20", "r": "CancelYourSaas/x-mcp", "s": 0}
 {"d": "2026-06-14", "r": "ChromeDevTools/chrome-devtools-mcp", "s": 43560}
 {"d": "2026-06-21", "r": "ChromeDevTools/chrome-devtools-mcp", "s": 44093}
 {"d": "2026-06-28", "r": "ChromeDevTools/chrome-devtools-mcp", "s": 44580}
@@ -167,6 +178,7 @@
 {"d": "2026-11-29", "r": "ChromeDevTools/chrome-devtools-mcp", "s": 59815}
 {"d": "2026-12-06", "r": "ChromeDevTools/chrome-devtools-mcp", "s": 61297}
 {"d": "2026-12-14", "r": "ChromeDevTools/chrome-devtools-mcp", "s": 63581}
+{"d": "2026-12-20", "r": "ChromeDevTools/chrome-devtools-mcp", "s": 64001}
 {"d": "2026-06-10", "r": "CursorTouch/Windows-MCP", "s": 4706}
 {"d": "2026-06-14", "r": "CursorTouch/Windows-MCP", "s": 5974}
 {"d": "2026-06-21", "r": "CursorTouch/Windows-MCP", "s": 6176}
@@ -196,6 +208,7 @@
 {"d": "2026-11-29", "r": "CursorTouch/Windows-MCP", "s": 12297}
 {"d": "2026-12-06", "r": "CursorTouch/Windows-MCP", "s": 12543}
 {"d": "2026-12-14", "r": "CursorTouch/Windows-MCP", "s": 12881}
+{"d": "2026-12-20", "r": "CursorTouch/Windows-MCP", "s": 13109}
 {"d": "2026-06-10", "r": "D4Vinci/Scrapling", "s": 8937}
 {"d": "2026-08-16", "r": "D4Vinci/Scrapling", "s": 74387}
 {"d": "2026-08-23", "r": "D4Vinci/Scrapling", "s": 75985}
@@ -231,6 +244,7 @@
 {"d": "2026-11-29", "r": "DeusData/codebase-memory-mcp", "s": 49333}
 {"d": "2026-12-06", "r": "DeusData/codebase-memory-mcp", "s": 49704}
 {"d": "2026-12-14", "r": "DeusData/codebase-memory-mcp", "s": 49990}
+{"d": "2026-12-20", "r": "DeusData/codebase-memory-mcp", "s": 50198}
 {"d": "2026-06-10", "r": "GLips/Figma-Context-MCP", "s": 14691}
 {"d": "2026-06-14", "r": "GLips/Figma-Context-MCP", "s": 15099}
 {"d": "2026-06-21", "r": "GLips/Figma-Context-MCP", "s": 15168}
@@ -260,6 +274,7 @@
 {"d": "2026-11-29", "r": "GLips/Figma-Context-MCP", "s": 16336}
 {"d": "2026-12-06", "r": "GLips/Figma-Context-MCP", "s": 16393}
 {"d": "2026-12-14", "r": "GLips/Figma-Context-MCP", "s": 16441}
+{"d": "2026-12-20", "r": "GLips/Figma-Context-MCP", "s": 16464}
 {"d": "2026-06-10", "r": "GongRzhe/Office-PowerPoint-MCP-Server", "s": 1765}
 {"d": "2026-06-14", "r": "GongRzhe/Office-PowerPoint-MCP-Server", "s": 1787}
 {"d": "2026-06-21", "r": "GongRzhe/Office-PowerPoint-MCP-Server", "s": 1803}
@@ -289,6 +304,7 @@
 {"d": "2026-11-29", "r": "GongRzhe/Office-PowerPoint-MCP-Server", "s": 1863}
 {"d": "2026-12-06", "r": "GongRzhe/Office-PowerPoint-MCP-Server", "s": 1864}
 {"d": "2026-12-14", "r": "GongRzhe/Office-PowerPoint-MCP-Server", "s": 1863}
+{"d": "2026-12-20", "r": "GongRzhe/Office-PowerPoint-MCP-Server", "s": 1863}
 {"d": "2026-06-10", "r": "GongRzhe/Office-Word-MCP-Server", "s": 2030}
 {"d": "2026-06-14", "r": "GongRzhe/Office-Word-MCP-Server", "s": 2047}
 {"d": "2026-06-21", "r": "GongRzhe/Office-Word-MCP-Server", "s": 2059}
@@ -318,6 +334,7 @@
 {"d": "2026-11-29", "r": "GongRzhe/Office-Word-MCP-Server", "s": 2113}
 {"d": "2026-12-06", "r": "GongRzhe/Office-Word-MCP-Server", "s": 2112}
 {"d": "2026-12-14", "r": "GongRzhe/Office-Word-MCP-Server", "s": 2111}
+{"d": "2026-12-20", "r": "GongRzhe/Office-Word-MCP-Server", "s": 2114}
 {"d": "2026-06-10", "r": "IBM/mcp-context-forge", "s": 3834}
 {"d": "2026-06-14", "r": "IBM/mcp-context-forge", "s": 3883}
 {"d": "2026-06-21", "r": "IBM/mcp-context-forge", "s": 3933}
@@ -348,6 +365,7 @@
 {"d": "2026-11-29", "r": "Joooook/12306-mcp", "s": 2481}
 {"d": "2026-12-06", "r": "Joooook/12306-mcp", "s": 2524}
 {"d": "2026-12-14", "r": "Joooook/12306-mcp", "s": 2565}
+{"d": "2026-12-20", "r": "Joooook/12306-mcp", "s": 2576}
 {"d": "2026-06-10", "r": "Jpisnice/shadcn-ui-mcp-server", "s": 2642}
 {"d": "2026-06-14", "r": "Jpisnice/shadcn-ui-mcp-server", "s": 2796}
 {"d": "2026-06-21", "r": "Jpisnice/shadcn-ui-mcp-server", "s": 2799}
@@ -377,6 +395,7 @@
 {"d": "2026-11-29", "r": "Jpisnice/shadcn-ui-mcp-server", "s": 3115}
 {"d": "2026-12-06", "r": "Jpisnice/shadcn-ui-mcp-server", "s": 3120}
 {"d": "2026-12-14", "r": "Jpisnice/shadcn-ui-mcp-server", "s": 3123}
+{"d": "2026-12-20", "r": "Jpisnice/shadcn-ui-mcp-server", "s": 3132}
 {"d": "2026-06-10", "r": "LaurieWired/GhidraMCP", "s": 8905}
 {"d": "2026-06-14", "r": "LaurieWired/GhidraMCP", "s": 9214}
 {"d": "2026-06-21", "r": "LaurieWired/GhidraMCP", "s": 9304}
@@ -406,6 +425,7 @@
 {"d": "2026-11-29", "r": "LaurieWired/GhidraMCP", "s": 12078}
 {"d": "2026-12-06", "r": "LaurieWired/GhidraMCP", "s": 12184}
 {"d": "2026-12-14", "r": "LaurieWired/GhidraMCP", "s": 12260}
+{"d": "2026-12-20", "r": "LaurieWired/GhidraMCP", "s": 12357}
 {"d": "2026-08-30", "r": "MODSetter/SurfSense", "s": 16035}
 {"d": "2026-09-06", "r": "MODSetter/SurfSense", "s": 16100}
 {"d": "2026-09-13", "r": "MODSetter/SurfSense", "s": 16136}
@@ -439,6 +459,7 @@
 {"d": "2026-11-29", "r": "MiniMax-AI/MiniMax-MCP", "s": 1614}
 {"d": "2026-12-06", "r": "MiniMax-AI/MiniMax-MCP", "s": 1618}
 {"d": "2026-12-14", "r": "MiniMax-AI/MiniMax-MCP", "s": 1619}
+{"d": "2026-12-20", "r": "MiniMax-AI/MiniMax-MCP", "s": 1620}
 {"d": "2026-09-06", "r": "Orphograph/Orphograph", "s": 0}
 {"d": "2026-09-13", "r": "Orphograph/Orphograph", "s": 0}
 {"d": "2026-09-20", "r": "Orphograph/Orphograph", "s": 0}
@@ -454,6 +475,7 @@
 {"d": "2026-11-29", "r": "Orphograph/Orphograph", "s": 0}
 {"d": "2026-12-06", "r": "Orphograph/Orphograph", "s": 0}
 {"d": "2026-12-14", "r": "Orphograph/Orphograph", "s": 0}
+{"d": "2026-12-20", "r": "Orphograph/Orphograph", "s": 0}
 {"d": "2026-06-10", "r": "Pimzino/spec-workflow-mcp", "s": 4212}
 {"d": "2026-06-14", "r": "Pimzino/spec-workflow-mcp", "s": 4226}
 {"d": "2026-06-21", "r": "Pimzino/spec-workflow-mcp", "s": 4240}
@@ -483,10 +505,13 @@
 {"d": "2026-11-29", "r": "Pimzino/spec-workflow-mcp", "s": 4304}
 {"d": "2026-12-06", "r": "Pimzino/spec-workflow-mcp", "s": 4303}
 {"d": "2026-12-14", "r": "Pimzino/spec-workflow-mcp", "s": 4303}
+{"d": "2026-12-20", "r": "Pimzino/spec-workflow-mcp", "s": 4304}
 {"d": "2026-12-06", "r": "ThreeNativeHQ/threenative-asset-mcp", "s": 9}
 {"d": "2026-12-14", "r": "ThreeNativeHQ/threenative-asset-mcp", "s": 10}
+{"d": "2026-12-20", "r": "ThreeNativeHQ/threenative-asset-mcp", "s": 10}
 {"d": "2026-12-06", "r": "ThreeNativeHQ/threenative-sculpt-mcp", "s": 1}
 {"d": "2026-12-14", "r": "ThreeNativeHQ/threenative-sculpt-mcp", "s": 1}
+{"d": "2026-12-20", "r": "ThreeNativeHQ/threenative-sculpt-mcp", "s": 1}
 {"d": "2026-07-19", "r": "Xquik-dev/x-twitter-scraper", "s": 156}
 {"d": "2026-07-26", "r": "Xquik-dev/x-twitter-scraper", "s": 167}
 {"d": "2026-08-02", "r": "Xquik-dev/x-twitter-scraper", "s": 174}
@@ -509,17 +534,19 @@
 {"d": "2026-11-29", "r": "Xquik-dev/x-twitter-scraper", "s": 229}
 {"d": "2026-12-06", "r": "Xquik-dev/x-twitter-scraper", "s": 233}
 {"d": "2026-12-14", "r": "Xquik-dev/x-twitter-scraper", "s": 235}
-{"d": "2026-06-10", "r": "activepieces/activepieces", "s": 22123}
-{"d": "2026-06-14", "r": "activepieces/activepieces", "s": 22751}
-{"d": "2026-06-21", "r": "activepieces/activepieces", "s": 22882}
+{"d": "2026-12-20", "r": "Xquik-dev/x-twitter-scraper", "s": 240}
 {"d": "2026-12-14", "r": "aidrivelab/ai-news-mcp", "s": 0}
+{"d": "2026-12-20", "r": "aidrivelab/ai-news-mcp", "s": 0}
 {"d": "2026-12-06", "r": "aistudio12/socialmediascraper-mcp-node", "s": 0}
 {"d": "2026-12-14", "r": "aistudio12/socialmediascraper-mcp-node", "s": 0}
+{"d": "2026-12-20", "r": "aistudio12/socialmediascraper-mcp-node", "s": 0}
 {"d": "2026-11-22", "r": "aleksandrjefimov4-crypto/cheapcarent-mcp", "s": 0}
 {"d": "2026-11-29", "r": "aleksandrjefimov4-crypto/cheapcarent-mcp", "s": 0}
 {"d": "2026-12-06", "r": "aleksandrjefimov4-crypto/cheapcarent-mcp", "s": 0}
 {"d": "2026-12-14", "r": "aleksandrjefimov4-crypto/cheapcarent-mcp", "s": 0}
+{"d": "2026-12-20", "r": "aleksandrjefimov4-crypto/cheapcarent-mcp", "s": 0}
 {"d": "2026-12-14", "r": "alexadams6ix/imagera-skills", "s": 2}
+{"d": "2026-12-20", "r": "alexadams6ix/imagera-skills", "s": 2}
 {"d": "2026-09-27", "r": "apify/apify-mcp-server", "s": 8702}
 {"d": "2026-10-04", "r": "apify/apify-mcp-server", "s": 9585}
 {"d": "2026-10-11", "r": "apify/apify-mcp-server", "s": 10553}
@@ -532,9 +559,7 @@
 {"d": "2026-11-29", "r": "apify/apify-mcp-server", "s": 18427}
 {"d": "2026-12-06", "r": "apify/apify-mcp-server", "s": 19532}
 {"d": "2026-12-14", "r": "apify/apify-mcp-server", "s": 20674}
-{"d": "2026-06-10", "r": "awslabs/mcp", "s": 9069}
-{"d": "2026-06-14", "r": "awslabs/mcp", "s": 9263}
-{"d": "2026-06-21", "r": "awslabs/mcp", "s": 9304}
+{"d": "2026-12-20", "r": "apify/apify-mcp-server", "s": 21726}
 {"d": "2026-10-18", "r": "azmartone67/dchub-mcp-server", "s": 3}
 {"d": "2026-10-25", "r": "azmartone67/dchub-mcp-server", "s": 3}
 {"d": "2026-11-01", "r": "azmartone67/dchub-mcp-server", "s": 3}
@@ -544,6 +569,7 @@
 {"d": "2026-11-29", "r": "azmartone67/dchub-mcp-server", "s": 3}
 {"d": "2026-12-06", "r": "azmartone67/dchub-mcp-server", "s": 3}
 {"d": "2026-12-14", "r": "azmartone67/dchub-mcp-server", "s": 3}
+{"d": "2026-12-20", "r": "azmartone67/dchub-mcp-server", "s": 4}
 {"d": "2026-06-10", "r": "benborla/mcp-server-mysql", "s": 1246}
 {"d": "2026-06-14", "r": "benborla/mcp-server-mysql", "s": 1811}
 {"d": "2026-06-21", "r": "benborla/mcp-server-mysql", "s": 1845}
@@ -573,6 +599,7 @@
 {"d": "2026-11-29", "r": "benborla/mcp-server-mysql", "s": 2229}
 {"d": "2026-12-06", "r": "benborla/mcp-server-mysql", "s": 2235}
 {"d": "2026-12-14", "r": "benborla/mcp-server-mysql", "s": 2240}
+{"d": "2026-12-20", "r": "benborla/mcp-server-mysql", "s": 2248}
 {"d": "2026-06-10", "r": "bgauryy/octocode", "s": 845}
 {"d": "2026-06-14", "r": "bgauryy/octocode", "s": 864}
 {"d": "2026-06-21", "r": "bgauryy/octocode", "s": 867}
@@ -602,6 +629,7 @@
 {"d": "2026-11-29", "r": "bgauryy/octocode", "s": 969}
 {"d": "2026-12-06", "r": "bgauryy/octocode", "s": 977}
 {"d": "2026-12-14", "r": "bgauryy/octocode", "s": 984}
+{"d": "2026-12-20", "r": "bgauryy/octocode", "s": 987}
 {"d": "2026-11-01", "r": "bitbonsai/mcpvault", "s": 1708}
 {"d": "2026-11-08", "r": "bitbonsai/mcpvault", "s": 1718}
 {"d": "2026-11-15", "r": "bitbonsai/mcpvault", "s": 1724}
@@ -609,6 +637,7 @@
 {"d": "2026-11-29", "r": "bitbonsai/mcpvault", "s": 1733}
 {"d": "2026-12-06", "r": "bitbonsai/mcpvault", "s": 1739}
 {"d": "2026-12-14", "r": "bitbonsai/mcpvault", "s": 1755}
+{"d": "2026-12-20", "r": "bitbonsai/mcpvault", "s": 1771}
 {"d": "2026-06-10", "r": "blazickjp/arxiv-mcp-server", "s": 2828}
 {"d": "2026-06-14", "r": "blazickjp/arxiv-mcp-server", "s": 2860}
 {"d": "2026-06-21", "r": "blazickjp/arxiv-mcp-server", "s": 2873}
@@ -638,6 +667,7 @@
 {"d": "2026-11-29", "r": "blazickjp/arxiv-mcp-server", "s": 3313}
 {"d": "2026-12-06", "r": "blazickjp/arxiv-mcp-server", "s": 3325}
 {"d": "2026-12-14", "r": "blazickjp/arxiv-mcp-server", "s": 3340}
+{"d": "2026-12-20", "r": "blazickjp/arxiv-mcp-server", "s": 3349}
 {"d": "2026-06-10", "r": "brightdata/brightdata-mcp", "s": 2436}
 {"d": "2026-06-14", "r": "brightdata/brightdata-mcp", "s": 2449}
 {"d": "2026-06-21", "r": "brightdata/brightdata-mcp", "s": 2461}
@@ -667,9 +697,7 @@
 {"d": "2026-11-29", "r": "brightdata/brightdata-mcp", "s": 2741}
 {"d": "2026-12-06", "r": "brightdata/brightdata-mcp", "s": 2802}
 {"d": "2026-12-14", "r": "brightdata/brightdata-mcp", "s": 2805}
-{"d": "2026-06-10", "r": "cameroncooke/XcodeBuildMCP", "s": 5792}
-{"d": "2026-06-14", "r": "cameroncooke/XcodeBuildMCP", "s": 5899}
-{"d": "2026-06-21", "r": "cameroncooke/XcodeBuildMCP", "s": 5945}
+{"d": "2026-12-20", "r": "brightdata/brightdata-mcp", "s": 2811}
 {"d": "2026-06-10", "r": "casdoor/casdoor", "s": 13033}
 {"d": "2026-06-14", "r": "casdoor/casdoor", "s": 13770}
 {"d": "2026-06-21", "r": "casdoor/casdoor", "s": 13800}
@@ -709,6 +737,7 @@
 {"d": "2026-11-29", "r": "chongdashu/unreal-mcp", "s": 2124}
 {"d": "2026-12-06", "r": "chongdashu/unreal-mcp", "s": 2143}
 {"d": "2026-12-14", "r": "chongdashu/unreal-mcp", "s": 2160}
+{"d": "2026-12-20", "r": "chongdashu/unreal-mcp", "s": 2181}
 {"d": "2026-06-10", "r": "chopratejas/headroom", "s": 16123}
 {"d": "2026-06-14", "r": "chopratejas/headroom", "s": 26980}
 {"d": "2026-06-21", "r": "chopratejas/headroom", "s": 42376}
@@ -742,6 +771,7 @@
 {"d": "2026-11-29", "r": "coddingtonbear/obsidian-local-rest-api", "s": 3215}
 {"d": "2026-12-06", "r": "coddingtonbear/obsidian-local-rest-api", "s": 3248}
 {"d": "2026-12-14", "r": "coddingtonbear/obsidian-local-rest-api", "s": 3291}
+{"d": "2026-12-20", "r": "coddingtonbear/obsidian-local-rest-api", "s": 3304}
 {"d": "2026-06-10", "r": "containers/kubernetes-mcp-server", "s": 1147}
 {"d": "2026-06-14", "r": "containers/kubernetes-mcp-server", "s": 1684}
 {"d": "2026-06-21", "r": "containers/kubernetes-mcp-server", "s": 1710}
@@ -771,6 +801,7 @@
 {"d": "2026-11-29", "r": "containers/kubernetes-mcp-server", "s": 2293}
 {"d": "2026-12-06", "r": "containers/kubernetes-mcp-server", "s": 2305}
 {"d": "2026-12-14", "r": "containers/kubernetes-mcp-server", "s": 2322}
+{"d": "2026-12-20", "r": "containers/kubernetes-mcp-server", "s": 2344}
 {"d": "2026-06-10", "r": "czlonkowski/n8n-mcp", "s": 13294}
 {"d": "2026-06-14", "r": "czlonkowski/n8n-mcp", "s": 21733}
 {"d": "2026-06-21", "r": "czlonkowski/n8n-mcp", "s": 21887}
@@ -800,6 +831,7 @@
 {"d": "2026-11-29", "r": "czlonkowski/n8n-mcp", "s": 23330}
 {"d": "2026-12-06", "r": "czlonkowski/n8n-mcp", "s": 23353}
 {"d": "2026-12-14", "r": "czlonkowski/n8n-mcp", "s": 23382}
+{"d": "2026-12-20", "r": "czlonkowski/n8n-mcp", "s": 23434}
 {"d": "2026-06-10", "r": "datagouv/datagouv-mcp", "s": 1388}
 {"d": "2026-06-14", "r": "datagouv/datagouv-mcp", "s": 1535}
 {"d": "2026-06-21", "r": "datagouv/datagouv-mcp", "s": 1541}
@@ -829,6 +861,7 @@
 {"d": "2026-11-29", "r": "datagouv/datagouv-mcp", "s": 1644}
 {"d": "2026-12-06", "r": "datagouv/datagouv-mcp", "s": 1645}
 {"d": "2026-12-14", "r": "datagouv/datagouv-mcp", "s": 1647}
+{"d": "2026-12-20", "r": "datagouv/datagouv-mcp", "s": 1651}
 {"d": "2026-08-02", "r": "doteyeso-ops/mcp-server-vibes-coded", "s": 2}
 {"d": "2026-08-09", "r": "doteyeso-ops/mcp-server-vibes-coded", "s": 3}
 {"d": "2026-08-16", "r": "doteyeso-ops/mcp-server-vibes-coded", "s": 3}
@@ -849,6 +882,7 @@
 {"d": "2026-11-29", "r": "doteyeso-ops/mcp-server-vibes-coded", "s": 3}
 {"d": "2026-12-06", "r": "doteyeso-ops/mcp-server-vibes-coded", "s": 3}
 {"d": "2026-12-14", "r": "doteyeso-ops/mcp-server-vibes-coded", "s": 3}
+{"d": "2026-12-20", "r": "doteyeso-ops/mcp-server-vibes-coded", "s": 3}
 {"d": "2026-08-30", "r": "duty1g/x64dbg-mcp-server", "s": 1766}
 {"d": "2026-09-06", "r": "duty1g/x64dbg-mcp-server", "s": 1894}
 {"d": "2026-09-13", "r": "duty1g/x64dbg-mcp-server", "s": 1951}
@@ -865,6 +899,7 @@
 {"d": "2026-11-29", "r": "duty1g/x64dbg-mcp-server", "s": 2901}
 {"d": "2026-12-06", "r": "duty1g/x64dbg-mcp-server", "s": 2956}
 {"d": "2026-12-14", "r": "duty1g/x64dbg-mcp-server", "s": 2988}
+{"d": "2026-12-20", "r": "duty1g/x64dbg-mcp-server", "s": 3009}
 {"d": "2026-06-10", "r": "epiral/bb-browser", "s": 5612}
 {"d": "2026-06-14", "r": "epiral/bb-browser", "s": 5779}
 {"d": "2026-06-21", "r": "epiral/bb-browser", "s": 5836}
@@ -894,6 +929,7 @@
 {"d": "2026-11-29", "r": "epiral/bb-browser", "s": 6269}
 {"d": "2026-12-06", "r": "epiral/bb-browser", "s": 6263}
 {"d": "2026-12-14", "r": "epiral/bb-browser", "s": 6264}
+{"d": "2026-12-20", "r": "epiral/bb-browser", "s": 6262}
 {"d": "2026-06-10", "r": "executeautomation/mcp-playwright", "s": 5531}
 {"d": "2026-06-14", "r": "executeautomation/mcp-playwright", "s": 5554}
 {"d": "2026-06-21", "r": "executeautomation/mcp-playwright", "s": 5554}
@@ -923,6 +959,7 @@
 {"d": "2026-11-29", "r": "executeautomation/mcp-playwright", "s": 5682}
 {"d": "2026-12-06", "r": "executeautomation/mcp-playwright", "s": 5686}
 {"d": "2026-12-14", "r": "executeautomation/mcp-playwright", "s": 5685}
+{"d": "2026-12-20", "r": "executeautomation/mcp-playwright", "s": 5686}
 {"d": "2026-09-20", "r": "feder-cr/AIHawk", "s": 31602}
 {"d": "2026-11-08", "r": "feder-cr/Jobs_Applier_AI_Agent", "s": 32410}
 {"d": "2026-11-15", "r": "feder-cr/Jobs_Applier_AI_Agent", "s": 32541}
@@ -965,9 +1002,11 @@
 {"d": "2026-11-29", "r": "firecrawl/firecrawl-mcp-server", "s": 7949}
 {"d": "2026-12-06", "r": "firecrawl/firecrawl-mcp-server", "s": 8003}
 {"d": "2026-12-14", "r": "firecrawl/firecrawl-mcp-server", "s": 8063}
+{"d": "2026-12-20", "r": "firecrawl/firecrawl-mcp-server", "s": 8109}
 {"d": "2026-11-29", "r": "geonodecom/mcp", "s": 27}
 {"d": "2026-12-06", "r": "geonodecom/mcp", "s": 27}
 {"d": "2026-12-14", "r": "geonodecom/mcp", "s": 27}
+{"d": "2026-12-20", "r": "geonodecom/mcp", "s": 27}
 {"d": "2026-09-27", "r": "getsentry/MobileBuildMCP", "s": 6434}
 {"d": "2026-10-04", "r": "getsentry/MobileBuildMCP", "s": 6458}
 {"d": "2026-10-11", "r": "getsentry/MobileBuildMCP", "s": 6475}
@@ -980,6 +1019,7 @@
 {"d": "2026-11-29", "r": "getsentry/MobileBuildMCP", "s": 6610}
 {"d": "2026-12-06", "r": "getsentry/MobileBuildMCP", "s": 6630}
 {"d": "2026-12-14", "r": "getsentry/MobileBuildMCP", "s": 6648}
+{"d": "2026-12-20", "r": "getsentry/MobileBuildMCP", "s": 6672}
 {"d": "2026-06-10", "r": "getsentry/XcodeBuildMCP", "s": 4287}
 {"d": "2026-06-14", "r": "getsentry/XcodeBuildMCP", "s": 5899}
 {"d": "2026-06-21", "r": "getsentry/XcodeBuildMCP", "s": 5944}
@@ -1026,9 +1066,7 @@
 {"d": "2026-11-29", "r": "github/github-mcp-server", "s": 34843}
 {"d": "2026-12-06", "r": "github/github-mcp-server", "s": 35027}
 {"d": "2026-12-14", "r": "github/github-mcp-server", "s": 35258}
-{"d": "2026-06-10", "r": "googleapis/genai-toolbox", "s": 15101}
-{"d": "2026-06-14", "r": "googleapis/genai-toolbox", "s": 15610}
-{"d": "2026-06-21", "r": "googleapis/genai-toolbox", "s": 15674}
+{"d": "2026-12-20", "r": "github/github-mcp-server", "s": 35428}
 {"d": "2026-06-10", "r": "googleapis/mcp-toolbox", "s": 14415}
 {"d": "2026-06-14", "r": "googleapis/mcp-toolbox", "s": 15610}
 {"d": "2026-06-21", "r": "googleapis/mcp-toolbox", "s": 15674}
@@ -1058,6 +1096,7 @@
 {"d": "2026-11-29", "r": "googleapis/mcp-toolbox", "s": 17013}
 {"d": "2026-12-06", "r": "googleapis/mcp-toolbox", "s": 17115}
 {"d": "2026-12-14", "r": "googleapis/mcp-toolbox", "s": 17231}
+{"d": "2026-12-20", "r": "googleapis/mcp-toolbox", "s": 17312}
 {"d": "2026-06-10", "r": "hangwin/mcp-chrome", "s": 11637}
 {"d": "2026-06-14", "r": "hangwin/mcp-chrome", "s": 11918}
 {"d": "2026-06-21", "r": "hangwin/mcp-chrome", "s": 11966}
@@ -1087,6 +1126,7 @@
 {"d": "2026-11-29", "r": "hangwin/mcp-chrome", "s": 12564}
 {"d": "2026-12-06", "r": "hangwin/mcp-chrome", "s": 12573}
 {"d": "2026-12-14", "r": "hangwin/mcp-chrome", "s": 12584}
+{"d": "2026-12-20", "r": "hangwin/mcp-chrome", "s": 12602}
 {"d": "2026-06-10", "r": "haris-musa/excel-mcp-server", "s": 3906}
 {"d": "2026-06-14", "r": "haris-musa/excel-mcp-server", "s": 3930}
 {"d": "2026-06-21", "r": "haris-musa/excel-mcp-server", "s": 3947}
@@ -1116,6 +1156,7 @@
 {"d": "2026-11-29", "r": "haris-musa/excel-mcp-server", "s": 4388}
 {"d": "2026-12-06", "r": "haris-musa/excel-mcp-server", "s": 4408}
 {"d": "2026-12-14", "r": "haris-musa/excel-mcp-server", "s": 4420}
+{"d": "2026-12-20", "r": "haris-musa/excel-mcp-server", "s": 4432}
 {"d": "2026-07-05", "r": "headroomlabs-ai/headroom", "s": 56599}
 {"d": "2026-07-12", "r": "headroomlabs-ai/headroom", "s": 58598}
 {"d": "2026-07-18", "r": "headroomlabs-ai/headroom", "s": 59815}
@@ -1159,6 +1200,7 @@
 {"d": "2026-11-29", "r": "idosal/git-mcp", "s": 8543}
 {"d": "2026-12-06", "r": "idosal/git-mcp", "s": 8542}
 {"d": "2026-12-14", "r": "idosal/git-mcp", "s": 8558}
+{"d": "2026-12-20", "r": "idosal/git-mcp", "s": 8574}
 {"d": "2026-07-26", "r": "jacob-bd/gemini-notebook-mcp-cli", "s": 5620}
 {"d": "2026-08-02", "r": "jacob-bd/gemini-notebook-mcp-cli", "s": 5702}
 {"d": "2026-08-09", "r": "jacob-bd/gemini-notebook-mcp-cli", "s": 5790}
@@ -1180,6 +1222,7 @@
 {"d": "2026-11-29", "r": "jacob-bd/gemini-notebook-mcp-cli", "s": 6615}
 {"d": "2026-12-06", "r": "jacob-bd/gemini-notebook-mcp-cli", "s": 6683}
 {"d": "2026-12-14", "r": "jacob-bd/gemini-notebook-mcp-cli", "s": 6726}
+{"d": "2026-12-20", "r": "jacob-bd/gemini-notebook-mcp-cli", "s": 6758}
 {"d": "2026-06-14", "r": "jacob-bd/notebooklm-mcp-cli", "s": 4873}
 {"d": "2026-06-21", "r": "jacob-bd/notebooklm-mcp-cli", "s": 4989}
 {"d": "2026-06-28", "r": "jacob-bd/notebooklm-mcp-cli", "s": 5080}
@@ -1187,20 +1230,15 @@
 {"d": "2026-07-12", "r": "jacob-bd/notebooklm-mcp-cli", "s": 5419}
 {"d": "2026-07-18", "r": "jacob-bd/notebooklm-mcp-cli", "s": 5499}
 {"d": "2026-07-19", "r": "jacob-bd/notebooklm-mcp-cli", "s": 5501}
-{"d": "2026-06-10", "r": "jlowin/fastmcp", "s": 25093}
-{"d": "2026-06-14", "r": "jlowin/fastmcp", "s": 25622}
-{"d": "2026-06-21", "r": "jlowin/fastmcp", "s": 25730}
 {"d": "2026-11-29", "r": "kajisho5/ffmpeg-skill", "s": 12601}
 {"d": "2026-12-06", "r": "kajisho5/ffmpeg-skill", "s": 14714}
 {"d": "2026-12-14", "r": "kajisho5/ffmpeg-skill", "s": 16503}
+{"d": "2026-12-20", "r": "kajisho5/ffmpeg-skill", "s": 18077}
 {"d": "2026-07-12", "r": "koala73/worldmonitor", "s": 61736}
 {"d": "2026-07-18", "r": "koala73/worldmonitor", "s": 62002}
 {"d": "2026-07-19", "r": "koala73/worldmonitor", "s": 62014}
 {"d": "2026-07-26", "r": "koala73/worldmonitor", "s": 74271}
 {"d": "2026-08-02", "r": "koala73/worldmonitor", "s": 77866}
-{"d": "2026-06-10", "r": "kreuzberg-dev/kreuzberg", "s": 8376}
-{"d": "2026-06-14", "r": "kreuzberg-dev/kreuzberg", "s": 8488}
-{"d": "2026-06-21", "r": "kreuzberg-dev/kreuzberg", "s": 8511}
 {"d": "2026-06-10", "r": "kucherenko/jscpd", "s": 5656}
 {"d": "2026-06-14", "r": "kucherenko/jscpd", "s": 5770}
 {"d": "2026-06-21", "r": "kucherenko/jscpd", "s": 5790}
@@ -1240,6 +1278,7 @@
 {"d": "2026-11-29", "r": "lharries/whatsapp-mcp", "s": 6975}
 {"d": "2026-12-06", "r": "lharries/whatsapp-mcp", "s": 7024}
 {"d": "2026-12-14", "r": "lharries/whatsapp-mcp", "s": 7053}
+{"d": "2026-12-20", "r": "lharries/whatsapp-mcp", "s": 7113}
 {"d": "2026-06-10", "r": "liaokongVFX/MCP-Chinese-Getting-Started-Guide", "s": 3316}
 {"d": "2026-06-14", "r": "liaokongVFX/MCP-Chinese-Getting-Started-Guide", "s": 3518}
 {"d": "2026-06-21", "r": "liaokongVFX/MCP-Chinese-Getting-Started-Guide", "s": 3521}
@@ -1261,9 +1300,7 @@
 {"d": "2026-11-29", "r": "louis030195/hyperconsciousness", "s": 10}
 {"d": "2026-12-06", "r": "louis030195/hyperconsciousness", "s": 10}
 {"d": "2026-12-14", "r": "louis030195/hyperconsciousness", "s": 10}
-{"d": "2026-06-10", "r": "mcp-use/mcp-use", "s": 9962}
-{"d": "2026-06-14", "r": "mcp-use/mcp-use", "s": 10101}
-{"d": "2026-06-21", "r": "mcp-use/mcp-use", "s": 10126}
+{"d": "2026-12-20", "r": "louis030195/hyperconsciousness", "s": 10}
 {"d": "2026-06-10", "r": "microsoft/playwright-mcp", "s": 32278}
 {"d": "2026-06-14", "r": "microsoft/playwright-mcp", "s": 33891}
 {"d": "2026-06-21", "r": "microsoft/playwright-mcp", "s": 34149}
@@ -1293,9 +1330,7 @@
 {"d": "2026-11-29", "r": "microsoft/playwright-mcp", "s": 40298}
 {"d": "2026-12-06", "r": "microsoft/playwright-mcp", "s": 40607}
 {"d": "2026-12-14", "r": "microsoft/playwright-mcp", "s": 40996}
-{"d": "2026-06-10", "r": "mindsdb/mindsdb", "s": 39142}
-{"d": "2026-06-14", "r": "mindsdb/mindsdb", "s": 39299}
-{"d": "2026-06-21", "r": "mindsdb/mindsdb", "s": 39318}
+{"d": "2026-12-20", "r": "microsoft/playwright-mcp", "s": 41267}
 {"d": "2026-07-26", "r": "mixelpixx/KiCAD-MCP-Server", "s": 1649}
 {"d": "2026-08-02", "r": "mixelpixx/KiCAD-MCP-Server", "s": 1732}
 {"d": "2026-08-09", "r": "mixelpixx/KiCAD-MCP-Server", "s": 1806}
@@ -1317,6 +1352,7 @@
 {"d": "2026-11-29", "r": "mixelpixx/KiCAD-MCP-Server", "s": 3628}
 {"d": "2026-12-06", "r": "mixelpixx/KiCAD-MCP-Server", "s": 3818}
 {"d": "2026-12-14", "r": "mixelpixx/KiCAD-MCP-Server", "s": 3931}
+{"d": "2026-12-20", "r": "mixelpixx/KiCAD-MCP-Server", "s": 4033}
 {"d": "2026-06-10", "r": "mksglu/context-mode", "s": 12064}
 {"d": "2026-06-14", "r": "mksglu/context-mode", "s": 17405}
 {"d": "2026-08-16", "r": "mksglu/context-mode", "s": 19892}
@@ -1337,6 +1373,7 @@
 {"d": "2026-11-29", "r": "mksglu/context-mode", "s": 34596}
 {"d": "2026-12-06", "r": "mksglu/context-mode", "s": 34911}
 {"d": "2026-12-14", "r": "mksglu/context-mode", "s": 39291}
+{"d": "2026-12-20", "r": "mksglu/context-mode", "s": 43139}
 {"d": "2026-06-10", "r": "mobile-next/mobile-mcp", "s": 5078}
 {"d": "2026-06-14", "r": "mobile-next/mobile-mcp", "s": 5196}
 {"d": "2026-06-21", "r": "mobile-next/mobile-mcp", "s": 5241}
@@ -1366,6 +1403,7 @@
 {"d": "2026-11-29", "r": "mobile-next/mobile-mcp", "s": 10981}
 {"d": "2026-12-06", "r": "mobile-next/mobile-mcp", "s": 11151}
 {"d": "2026-12-14", "r": "mobile-next/mobile-mcp", "s": 11334}
+{"d": "2026-12-20", "r": "mobile-next/mobile-mcp", "s": 11476}
 {"d": "2026-06-10", "r": "modelscope/FunASR", "s": 16655}
 {"d": "2026-06-14", "r": "modelscope/FunASR", "s": 17968}
 {"d": "2026-06-21", "r": "modelscope/FunASR", "s": 18387}
@@ -1405,6 +1443,7 @@
 {"d": "2026-11-29", "r": "mrexodia/ida-pro-mcp", "s": 13634}
 {"d": "2026-12-06", "r": "mrexodia/ida-pro-mcp", "s": 13706}
 {"d": "2026-12-14", "r": "mrexodia/ida-pro-mcp", "s": 13751}
+{"d": "2026-12-20", "r": "mrexodia/ida-pro-mcp", "s": 13823}
 {"d": "2026-08-09", "r": "neka-nat/freecad-mcp", "s": 1718}
 {"d": "2026-08-16", "r": "neka-nat/freecad-mcp", "s": 1819}
 {"d": "2026-08-23", "r": "neka-nat/freecad-mcp", "s": 1882}
@@ -1424,6 +1463,7 @@
 {"d": "2026-11-29", "r": "neka-nat/freecad-mcp", "s": 3529}
 {"d": "2026-12-06", "r": "neka-nat/freecad-mcp", "s": 3620}
 {"d": "2026-12-14", "r": "neka-nat/freecad-mcp", "s": 3728}
+{"d": "2026-12-20", "r": "neka-nat/freecad-mcp", "s": 3822}
 {"d": "2026-11-01", "r": "nuanu-ai/agent-payment-node", "s": 26}
 {"d": "2026-11-08", "r": "nuanu-ai/agent-payment-node", "s": 75}
 {"d": "2026-11-15", "r": "nuanu-ai/agent-payment-node", "s": 72}
@@ -1431,6 +1471,7 @@
 {"d": "2026-11-29", "r": "nuanu-ai/agent-payment-node", "s": 39}
 {"d": "2026-12-06", "r": "nuanu-ai/agent-payment-node", "s": 41}
 {"d": "2026-12-14", "r": "nuanu-ai/agent-payment-node", "s": 28}
+{"d": "2026-12-20", "r": "nuanu-ai/agent-payment-node", "s": 14}
 {"d": "2026-06-10", "r": "oraios/serena", "s": 24020}
 {"d": "2026-06-14", "r": "oraios/serena", "s": 25337}
 {"d": "2026-06-21", "r": "oraios/serena", "s": 25594}
@@ -1460,6 +1501,7 @@
 {"d": "2026-11-29", "r": "oraios/serena", "s": 31820}
 {"d": "2026-12-06", "r": "oraios/serena", "s": 32004}
 {"d": "2026-12-14", "r": "oraios/serena", "s": 32207}
+{"d": "2026-12-20", "r": "oraios/serena", "s": 32402}
 {"d": "2026-08-16", "r": "palisadeemail/palisade-mcp", "s": 0}
 {"d": "2026-08-23", "r": "palisadeemail/palisade-mcp", "s": 0}
 {"d": "2026-08-30", "r": "palisadeemail/palisade-mcp", "s": 0}
@@ -1478,6 +1520,7 @@
 {"d": "2026-11-29", "r": "palisadeemail/palisade-mcp", "s": 1}
 {"d": "2026-12-06", "r": "palisadeemail/palisade-mcp", "s": 1}
 {"d": "2026-12-14", "r": "palisadeemail/palisade-mcp", "s": 1}
+{"d": "2026-12-20", "r": "palisadeemail/palisade-mcp", "s": 1}
 {"d": "2026-06-10", "r": "perplexityai/modelcontextprotocol", "s": 1950}
 {"d": "2026-06-14", "r": "perplexityai/modelcontextprotocol", "s": 2301}
 {"d": "2026-06-21", "r": "perplexityai/modelcontextprotocol", "s": 2324}
@@ -1507,6 +1550,7 @@
 {"d": "2026-11-29", "r": "perplexityai/modelcontextprotocol", "s": 2667}
 {"d": "2026-12-06", "r": "perplexityai/modelcontextprotocol", "s": 2683}
 {"d": "2026-12-14", "r": "perplexityai/modelcontextprotocol", "s": 2693}
+{"d": "2026-12-20", "r": "perplexityai/modelcontextprotocol", "s": 2706}
 {"d": "2026-06-14", "r": "qdrant/mcp-server-qdrant", "s": 1434}
 {"d": "2026-06-21", "r": "qdrant/mcp-server-qdrant", "s": 1440}
 {"d": "2026-06-28", "r": "qdrant/mcp-server-qdrant", "s": 1445}
@@ -1535,6 +1579,7 @@
 {"d": "2026-11-29", "r": "qdrant/mcp-server-qdrant", "s": 1580}
 {"d": "2026-12-06", "r": "qdrant/mcp-server-qdrant", "s": 1583}
 {"d": "2026-12-14", "r": "qdrant/mcp-server-qdrant", "s": 1587}
+{"d": "2026-12-20", "r": "qdrant/mcp-server-qdrant", "s": 1591}
 {"d": "2026-07-05", "r": "refreshdotdev/web-eval-agent", "s": 1243}
 {"d": "2026-07-12", "r": "refreshdotdev/web-eval-agent", "s": 1241}
 {"d": "2026-07-18", "r": "refreshdotdev/web-eval-agent", "s": 1241}
@@ -1560,6 +1605,7 @@
 {"d": "2026-11-29", "r": "refreshdotdev/web-eval-agent", "s": 1230}
 {"d": "2026-12-06", "r": "refreshdotdev/web-eval-agent", "s": 1230}
 {"d": "2026-12-14", "r": "refreshdotdev/web-eval-agent", "s": 1231}
+{"d": "2026-12-20", "r": "refreshdotdev/web-eval-agent", "s": 1230}
 {"d": "2026-06-10", "r": "robotmcp/ros-mcp-server", "s": 1010}
 {"d": "2026-06-14", "r": "robotmcp/ros-mcp-server", "s": 1282}
 {"d": "2026-06-21", "r": "robotmcp/ros-mcp-server", "s": 1300}
@@ -1589,6 +1635,7 @@
 {"d": "2026-11-29", "r": "robotmcp/ros-mcp-server", "s": 1541}
 {"d": "2026-12-06", "r": "robotmcp/ros-mcp-server", "s": 1554}
 {"d": "2026-12-14", "r": "robotmcp/ros-mcp-server", "s": 1560}
+{"d": "2026-12-20", "r": "robotmcp/ros-mcp-server", "s": 1592}
 {"d": "2026-06-14", "r": "sansan0/TrendRadar", "s": 59417}
 {"d": "2026-06-21", "r": "sansan0/TrendRadar", "s": 59712}
 {"d": "2026-06-28", "r": "sansan0/TrendRadar", "s": 59980}
@@ -1638,6 +1685,7 @@
 {"d": "2026-11-29", "r": "smallhandsome/shotapi-mcp-server", "s": 1}
 {"d": "2026-12-06", "r": "smallhandsome/shotapi-mcp-server", "s": 1}
 {"d": "2026-12-14", "r": "smallhandsome/shotapi-mcp-server", "s": 1}
+{"d": "2026-12-20", "r": "smallhandsome/shotapi-mcp-server", "s": 1}
 {"d": "2026-10-04", "r": "snow884/adam-network", "s": 0}
 {"d": "2026-10-11", "r": "snow884/adam-network", "s": 0}
 {"d": "2026-10-18", "r": "snow884/adam-network", "s": 0}
@@ -1649,6 +1697,7 @@
 {"d": "2026-11-29", "r": "snow884/adam-network", "s": 1}
 {"d": "2026-12-06", "r": "snow884/adam-network", "s": 1}
 {"d": "2026-12-14", "r": "snow884/adam-network", "s": 1}
+{"d": "2026-12-20", "r": "snow884/adam-network", "s": 1}
 {"d": "2026-06-10", "r": "sooperset/mcp-atlassian", "s": 4754}
 {"d": "2026-06-14", "r": "sooperset/mcp-atlassian", "s": 5393}
 {"d": "2026-06-21", "r": "sooperset/mcp-atlassian", "s": 5425}
@@ -1678,6 +1727,8 @@
 {"d": "2026-11-29", "r": "sooperset/mcp-atlassian", "s": 6166}
 {"d": "2026-12-06", "r": "sooperset/mcp-atlassian", "s": 6186}
 {"d": "2026-12-14", "r": "sooperset/mcp-atlassian", "s": 6204}
+{"d": "2026-12-20", "r": "sooperset/mcp-atlassian", "s": 6228}
+{"d": "2026-12-20", "r": "statsnethq/statsnet-mcp", "s": 1}
 {"d": "2026-09-13", "r": "stonianua/neither-mcp", "s": 0}
 {"d": "2026-09-20", "r": "stonianua/neither-mcp", "s": 0}
 {"d": "2026-09-27", "r": "stonianua/neither-mcp", "s": 0}
@@ -1692,6 +1743,7 @@
 {"d": "2026-11-29", "r": "stonianua/neither-mcp", "s": 0}
 {"d": "2026-12-06", "r": "stonianua/neither-mcp", "s": 0}
 {"d": "2026-12-14", "r": "stonianua/neither-mcp", "s": 0}
+{"d": "2026-12-20", "r": "stonianua/neither-mcp", "s": 0}
 {"d": "2026-06-10", "r": "supermemoryai/apple-mcp", "s": 2993}
 {"d": "2026-06-14", "r": "supermemoryai/apple-mcp", "s": 3117}
 {"d": "2026-06-21", "r": "supermemoryai/apple-mcp", "s": 3117}
@@ -1721,6 +1773,8 @@
 {"d": "2026-11-29", "r": "supermemoryai/apple-mcp", "s": 3113}
 {"d": "2026-12-06", "r": "supermemoryai/apple-mcp", "s": 3109}
 {"d": "2026-12-14", "r": "supermemoryai/apple-mcp", "s": 3112}
+{"d": "2026-12-20", "r": "supermemoryai/apple-mcp", "s": 3112}
+{"d": "2026-12-20", "r": "swswordholy-tech/AgentsChat", "s": 2}
 {"d": "2026-07-26", "r": "t8y2/dbx", "s": 11698}
 {"d": "2026-08-02", "r": "t8y2/dbx", "s": 12933}
 {"d": "2026-06-10", "r": "tadata-org/fastapi_mcp", "s": 11509}
@@ -1748,7 +1802,9 @@
 {"d": "2026-11-29", "r": "tech-Vythos/mcp", "s": 0}
 {"d": "2026-12-06", "r": "tech-Vythos/mcp", "s": 1}
 {"d": "2026-12-14", "r": "tech-Vythos/mcp", "s": 1}
+{"d": "2026-12-20", "r": "tech-Vythos/mcp", "s": 1}
 {"d": "2026-12-14", "r": "tokportal/tokportal-mcp", "s": 2}
+{"d": "2026-12-20", "r": "tokportal/tokportal-mcp", "s": 2}
 {"d": "2026-06-10", "r": "triggerdotdev/trigger.dev", "s": 13583}
 {"d": "2026-06-14", "r": "triggerdotdev/trigger.dev", "s": 15341}
 {"d": "2026-06-21", "r": "triggerdotdev/trigger.dev", "s": 15422}
@@ -1759,10 +1815,8 @@
 {"d": "2026-07-19", "r": "triggerdotdev/trigger.dev", "s": 15683}
 {"d": "2026-07-26", "r": "triggerdotdev/trigger.dev", "s": 15760}
 {"d": "2026-08-02", "r": "triggerdotdev/trigger.dev", "s": 15839}
-{"d": "2026-06-10", "r": "u14app/deep-research", "s": 4588}
-{"d": "2026-06-14", "r": "u14app/deep-research", "s": 4610}
-{"d": "2026-06-21", "r": "u14app/deep-research", "s": 4617}
 {"d": "2026-12-14", "r": "ultramcp/ultra-plugins", "s": 0}
+{"d": "2026-12-20", "r": "ultramcp/ultra-plugins", "s": 0}
 {"d": "2026-06-10", "r": "upstash/context7", "s": 54897}
 {"d": "2026-06-14", "r": "upstash/context7", "s": 57335}
 {"d": "2026-06-21", "r": "upstash/context7", "s": 57788}
@@ -1792,6 +1846,7 @@
 {"d": "2026-11-29", "r": "upstash/context7", "s": 65643}
 {"d": "2026-12-06", "r": "upstash/context7", "s": 65983}
 {"d": "2026-12-14", "r": "upstash/context7", "s": 66367}
+{"d": "2026-12-20", "r": "upstash/context7", "s": 66729}
 {"d": "2026-09-20", "r": "usenetstate/statsnet-mcp", "s": 0}
 {"d": "2026-09-27", "r": "usenetstate/statsnet-mcp", "s": 0}
 {"d": "2026-10-04", "r": "usenetstate/statsnet-mcp", "s": 0}
@@ -1825,6 +1880,7 @@
 {"d": "2026-11-29", "r": "vbkotecha/agentservices-api", "s": 2}
 {"d": "2026-12-06", "r": "vbkotecha/agentservices-api", "s": 2}
 {"d": "2026-12-14", "r": "vbkotecha/agentservices-api", "s": 2}
+{"d": "2026-12-20", "r": "vbkotecha/agentservices-api", "s": 2}
 {"d": "2026-06-10", "r": "wonderwhy-er/DesktopCommanderMCP", "s": 6070}
 {"d": "2026-06-14", "r": "wonderwhy-er/DesktopCommanderMCP", "s": 6168}
 {"d": "2026-06-21", "r": "wonderwhy-er/DesktopCommanderMCP", "s": 6189}
@@ -1854,6 +1910,7 @@
 {"d": "2026-11-29", "r": "wonderwhy-er/DesktopCommanderMCP", "s": 10469}
 {"d": "2026-12-06", "r": "wonderwhy-er/DesktopCommanderMCP", "s": 10547}
 {"d": "2026-12-14", "r": "wonderwhy-er/DesktopCommanderMCP", "s": 10605}
+{"d": "2026-12-20", "r": "wonderwhy-er/DesktopCommanderMCP", "s": 10666}
 {"d": "2026-08-30", "r": "worklittle/jobs-mcp", "s": 0}
 {"d": "2026-09-06", "r": "worklittle/jobs-mcp", "s": 0}
 {"d": "2026-09-13", "r": "worklittle/jobs-mcp", "s": 0}
@@ -1870,7 +1927,9 @@
 {"d": "2026-11-29", "r": "worklittle/jobs-mcp", "s": 0}
 {"d": "2026-12-06", "r": "worklittle/jobs-mcp", "s": 0}
 {"d": "2026-12-14", "r": "worklittle/jobs-mcp", "s": 0}
+{"d": "2026-12-20", "r": "worklittle/jobs-mcp", "s": 0}
 {"d": "2026-12-14", "r": "wrong-nebula/sculta", "s": 23949}
+{"d": "2026-12-20", "r": "wrong-nebula/sculta", "s": 33844}
 {"d": "2026-06-28", "r": "xberg-io/xberg", "s": 8565}
 {"d": "2026-07-05", "r": "xberg-io/xberg", "s": 8594}
 {"d": "2026-07-12", "r": "xberg-io/xberg", "s": 8610}
@@ -1882,6 +1941,7 @@
 {"d": "2026-11-29", "r": "xerj-org/xerj", "s": 22733}
 {"d": "2026-12-06", "r": "xerj-org/xerj", "s": 25111}
 {"d": "2026-12-14", "r": "xerj-org/xerj", "s": 27182}
+{"d": "2026-12-20", "r": "xerj-org/xerj", "s": 27872}
 {"d": "2026-06-10", "r": "xpzouying/xiaohongshu-mcp", "s": 8777}
 {"d": "2026-06-14", "r": "xpzouying/xiaohongshu-mcp", "s": 14151}
 {"d": "2026-06-21", "r": "xpzouying/xiaohongshu-mcp", "s": 14261}
@@ -1911,8 +1971,10 @@
 {"d": "2026-11-29", "r": "xpzouying/xiaohongshu-mcp", "s": 17383}
 {"d": "2026-12-06", "r": "xpzouying/xiaohongshu-mcp", "s": 17502}
 {"d": "2026-12-14", "r": "xpzouying/xiaohongshu-mcp", "s": 17703}
+{"d": "2026-12-20", "r": "xpzouying/xiaohongshu-mcp", "s": 17818}
 {"d": "2026-12-06", "r": "yellowstake/agent-desk", "s": 0}
 {"d": "2026-12-14", "r": "yellowstake/agent-desk", "s": 0}
+{"d": "2026-12-20", "r": "yellowstake/agent-desk", "s": 0}
 {"d": "2026-09-13", "r": "yuniko-software/minecraft-mcp-server", "s": 736}
 {"d": "2026-09-20", "r": "yuniko-software/minecraft-mcp-server", "s": 747}
 {"d": "2026-09-27", "r": "yuniko-software/minecraft-mcp-server", "s": 760}
@@ -1927,6 +1989,7 @@
 {"d": "2026-11-29", "r": "yuniko-software/minecraft-mcp-server", "s": 838}
 {"d": "2026-12-06", "r": "yuniko-software/minecraft-mcp-server", "s": 846}
 {"d": "2026-12-14", "r": "yuniko-software/minecraft-mcp-server", "s": 850}
+{"d": "2026-12-20", "r": "yuniko-software/minecraft-mcp-server", "s": 855}
 {"d": "2026-06-10", "r": "yusufkaraaslan/Skill_Seekers", "s": 9084}
 {"d": "2026-06-14", "r": "yusufkaraaslan/Skill_Seekers", "s": 14072}
 {"d": "2026-06-21", "r": "yusufkaraaslan/Skill_Seekers", "s": 14213}
@@ -1963,6 +2026,7 @@
 {"d": "2026-11-29", "r": "zambodotdev/zambo-mcp", "s": 1}
 {"d": "2026-12-06", "r": "zambodotdev/zambo-mcp", "s": 1}
 {"d": "2026-12-14", "r": "zambodotdev/zambo-mcp", "s": 1}
+{"d": "2026-12-20", "r": "zambodotdev/zambo-mcp", "s": 1}
 {"d": "2026-06-10", "r": "zcaceres/markdownify-mcp", "s": 2728}
 {"d": "2026-06-14", "r": "zcaceres/markdownify-mcp", "s": 2735}
 {"d": "2026-06-21", "r": "zcaceres/markdownify-mcp", "s": 2754}
@@ -1992,6 +2056,7 @@
 {"d": "2026-11-29", "r": "zcaceres/markdownify-mcp", "s": 3009}
 {"d": "2026-12-06", "r": "zcaceres/markdownify-mcp", "s": 3009}
 {"d": "2026-12-14", "r": "zcaceres/markdownify-mcp", "s": 3011}
+{"d": "2026-12-20", "r": "zcaceres/markdownify-mcp", "s": 3015}
 {"d": "2026-07-12", "r": "zylon-ai/private-gpt", "s": 57330}
 {"d": "2026-07-18", "r": "zylon-ai/private-gpt", "s": 57338}
 {"d": "2026-07-19", "r": "zylon-ai/private-gpt", "s": 57341}
